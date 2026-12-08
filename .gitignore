@@ -53,3 +53,16 @@ dkms.conf
 
 # debug information files
 *.dwo
+
+# Simplicity Studio / CMake build artifacts & local IDE metadata
+cmake_gcc/build/
+.uceditor/
+.codex/
+.vscode/
+trashed_modified_files/
+.projectlinkstore
+.silabsExtContext
+*.rps
+*.bin
+*.s37
+*.axf
